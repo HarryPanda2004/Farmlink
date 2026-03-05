@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FarmLink - Connecting Farmers & Vendors</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+<h1>🌱 FarmLink</h1>
+<p>Connecting Farmers Directly with Local Vendors</p>
+</header>
+
+<nav>
+<a href="#market">Marketplace</a>
+<a href="#pricing">Pricing</a>
+<a href="#inputs">Farm Inputs</a>
+<a href="#weather">Weather</a>
+<a href="#logistics">Logistics</a>
+<a href="#payment">Payments</a>
+</nav>
+
+<section class="hero">
+<h2>Empowering Farmers. Supporting Vendors.</h2>
+<p>A transparent digital platform for fair pricing, better productivity, and sustainable agriculture.</p>
+<button onclick="document.getElementById('market').scrollIntoView()">Explore Marketplace</button>
+</section>
+
+<!-- FARMER PRODUCE FORM -->
+
+<section class="card-section">
+
+<h2>Add Produce (Farmer)</h2>
+
+<form id="produceForm">
+
+<input type="text" id="product" placeholder="Product Name" required>
+
+<input type="number" id="quantity" placeholder="Quantity (kg)" required>
+
+<input type="number" id="price" placeholder="Price per kg" required>
+
+<button type="submit">Add Produce</button>
+
+</form>
+
+</section>
+
+
+<!-- PRODUCE LIST -->
+
+<section class="card-section">
+
+<h2>Available Produce</h2>
+
+<div id="produceList" class="card-container"></div>
+
+</section>
+
+
+<section id="market" class="card-section">
+
+<h2>Direct Marketplace</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Farmers</h3>
+<p>List fruits and vegetables with quantity, harvest date, price, and location.</p>
+</div>
+
+<div class="card">
+<h3>Vendors</h3>
+<p>Browse fresh produce, compare prices, and place orders directly.</p>
+</div>
+
+<div class="card">
+<h3>No Middlemen</h3>
+<p>Farmers get better profits and vendors get fresh produce at fair prices.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="pricing" class="card-section">
+
+<h2>Transparent Pricing Dashboard</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Market Trends</h3>
+<p>Real-time updates on vegetable and fruit prices.</p>
+</div>
+
+<div class="card">
+<h3>Minimum Price</h3>
+<p>Farmers can set the minimum acceptable price.</p>
+</div>
+
+<div class="card">
+<h3>Vendor Comparison</h3>
+<p>Compare produce prices from multiple farmers.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="inputs" class="card-section">
+
+<h2>Agricultural Input Support</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Seeds</h3>
+<p>Buy high-quality certified seeds.</p>
+</div>
+
+<div class="card">
+<h3>Natural Fertilizers</h3>
+<p>Organic fertilizers for healthy soil.</p>
+</div>
+
+<div class="card">
+<h3>Modern Tools</h3>
+<p>Affordable farming equipment and tools.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="weather" class="card-section">
+
+<h2>Weather & Disaster Alerts</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Weather Forecast</h3>
+<p>Daily updates for planning farming activities.</p>
+</div>
+
+<div class="card">
+<h3>Extreme Alerts</h3>
+<p>Warnings for storms, floods, and droughts.</p>
+</div>
+
+<div class="card">
+<h3>Crop Protection</h3>
+<p>Advisories to protect crops during disasters.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="logistics" class="card-section">
+
+<h2>Logistics Coordination</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Transport Request</h3>
+<p>Farmers can request transport for produce delivery.</p>
+</div>
+
+<div class="card">
+<h3>Delivery Schedule</h3>
+<p>Vendors can choose preferred delivery times.</p>
+</div>
+
+<div class="card">
+<h3>Order Tracking</h3>
+<p>Track orders and delivery status in real time.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TRANSPORT FORM -->
+
+<section class="card-section">
+
+<h2>Transport Request</h2>
+
+<form id="transportForm">
+
+<input type="text" id="farmerName" placeholder="Farmer Name" required>
+
+<input type="text" id="pickup" placeholder="Pickup Location" required>
+
+<input type="text" id="delivery" placeholder="Delivery Location" required>
+
+<button type="submit">Request Transport</button>
+
+</form>
+
+<p id="transportMsg"></p>
+
+</section>
+
+
+<section id="payment" class="card-section">
+
+<h2>Secure Digital Payments</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Online Payment</h3>
+<p>Secure payment gateway for vendors.</p>
+</div>
+
+<div class="card">
+<h3>Invoices</h3>
+<p>Automatic invoice generation.</p>
+</div>
+
+<div class="card">
+<h3>Transaction History</h3>
+<p>Downloadable reports for farmers and vendors.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 FarmLink | Sustainable Agriculture Platform</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
